@@ -1,0 +1,25 @@
+.app-header {
+  padding: 40px 0 32px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 32px;
+  margin-top:3%;
+}
+
+.app-title {
+  font-size: 56px;
+  line-height: 1;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.app-title span {
+  color: var(--accent);
+}
+
+.app-subtitle {
+  color: var(--text-muted);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
