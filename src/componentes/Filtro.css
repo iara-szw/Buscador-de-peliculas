@@ -1,0 +1,17 @@
+
+
+
+.filter-bar select {
+  font-family: var(--font-body);
+  font-size: 14px;
+height: 44px;
+  font-weight: 500;
+  padding: 2.5%;
+  padding-left:35%;
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  background: #fff; 
+  color: #000;
+  appearance: none; 
+}

@@ -1,6 +1,5 @@
 .app-header {
   padding: 40px 0 32px;
-  border-bottom: 1px solid var(--border);
   margin-bottom: 32px;
   margin-top:3%;
 }
@@ -12,9 +11,6 @@
   margin-bottom: 4px;
 }
 
-.app-title span {
-  color: var(--accent);
-}
 
 .app-subtitle {
   color: var(--text-muted);
@@ -23,3 +19,12 @@
   text-transform: uppercase;
 }
 
+.Buscador {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #111;
+  padding: 10px;
+  border-radius: 10px;
+  gap: 8px;
+}

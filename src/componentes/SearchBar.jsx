@@ -10,8 +10,7 @@ const SearchBar = ({ onSearch }) => {
   };
 
   return (
-    <div className="Searchbar">
-    <form onSubmit={handleSubmit}>
+    <form className="Searchbar" onSubmit={handleSubmit}>
       <input
         type="text"
         placeholder="Buscar películas o series..."
@@ -21,7 +20,6 @@ const SearchBar = ({ onSearch }) => {
       <button type="submit" className="btn">Buscar</button>
       
     </form>
-    </div>
   );
 };
 

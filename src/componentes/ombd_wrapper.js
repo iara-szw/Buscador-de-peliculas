@@ -39,7 +39,7 @@ try {
 };
 
 
-const OMDBSearchWithYearType = async (titulo, y, type) => {
+const OMDBSearchByType = async (titulo, type) => {
 
   let returnObject = {
 
@@ -53,7 +53,7 @@ const OMDBSearchWithYearType = async (titulo, y, type) => {
 
 
 try {
- const url = `http://www.omdbapi.com/?apikey=${APIKEY}&s=${titulo}&y=${y}&type=${type}`;
+ const url = `http://www.omdbapi.com/?apikey=${APIKEY}&s=${titulo}}&type=${type}`;
     
     const response = await axios.get(url);
     const data = response.data;
@@ -65,7 +65,7 @@ try {
     }
 
   } catch (error) {
-    console.log("Error en OMDBSearchWithYearType:", error.message);
+    console.log("Error en OMDBSearchByType :", error.message);
   }
 
   return returnObject;
@@ -107,4 +107,4 @@ const OMDBGetByImdbID = async (imdbID) => {
 
 };
 
-export {OMDBSearchByPage, OMDBGetByImdbID};
+export {OMDBSearchByPage, OMDBGetByImdbID,OMDBSearchByType};
